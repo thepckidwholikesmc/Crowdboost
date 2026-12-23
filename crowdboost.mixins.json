@@ -1,0 +1,3 @@
+{"required":true,"package":"dev.crowd.mixin","compatibilityLevel":"JAVA_21",
+"client":["NameTagMixin","ArmorMixin","CapeMixin","HeldItemMixin","ParticleMixin","HidePlayerMixin"],
+"injectors":{"defaultRequire":1}}
